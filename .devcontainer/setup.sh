@@ -22,7 +22,6 @@ else
     echo "WARNING: Docker daemon is not running yet. Open a new terminal later and run: docker pull kathara/base"
 fi
 
-# The GitHub web upload drops executable bits, so restore them.
-chmod +x ./*.py ./*.sh 2>/dev/null || true
+chmod +x ./start_lab ./grade_lab ./*.py ./*.sh 2>/dev/null || true
 
-echo "== Setup finished. Run ./check_env.sh =="
+echo "== Setup finished. Start the lab with: sudo ./start_lab =="
